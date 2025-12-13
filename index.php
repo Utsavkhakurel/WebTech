@@ -11,14 +11,54 @@ $age = 20;
 $result = ($age >= 18) ? "Adult" : "Minor";
 echo $result;
 
-$a=10;
-$b=20;
-$swap = function(&$a, &$b) {
-    $temp = $a;
-    $a = $b;
+$x=10;
+$y=20;
+$swap = function(&$x, &$y) {
+    $temp = $x;
+    $x = $y;
     $b = $temp;
 };      
 ?>
+<?php
+$a = 10;
+$b = 20;
+
+echo "Before Swapping:<br>";
+echo "a = $a<br>";
+echo "b = $b<br>";
+
+
+$a = $a + $b;
+$b = $a - $b;
+$a = $a - $b;
+
+echo "<br>After Swapping:<br>";
+echo "a = $a<br>";
+echo "b = $b<br>";
+?>
+<?php
+$numbers = array(5, 2, 8, 1, 3);
+
+sort($numbers);
+
+echo "Ascending Order:<br>";
+foreach ($numbers as $num) {
+    echo $num . " ";
+}
+?>
+<br><br>
+<?php
+$numbers = array(5, 2, 8, 1, 3);
+
+rsort($numbers);
+
+echo "Descending Order:<br>";
+foreach ($numbers as $num) {
+    echo $num . " ";
+}
+?>
+
+
 <!DOCTYPE html>
 <html lang="en">
 <head>

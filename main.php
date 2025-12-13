@@ -19,10 +19,10 @@
     background-color: maroon;
     transition-property: all;
     transition-duration: 0.3s;
+    animation-timing-function: ease-in-out;
+
 }
-.h1{
-    text-align: center;
-}
+
     </style>
 
 
